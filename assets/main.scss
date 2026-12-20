@@ -716,3 +716,21 @@
     font-size: 0.85rem;
   }
 }
+
+/* =====================================================
+   Mermaid 図
+   ===================================================== */
+
+pre.mermaid {
+  background-color: transparent;
+  border: 0;
+  border-radius: 0;
+  padding: 0;
+  text-align: center;
+  overflow-x: auto;
+}
+
+pre.mermaid svg {
+  max-width: 100%;
+  height: auto;
+}

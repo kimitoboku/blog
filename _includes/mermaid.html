@@ -1,0 +1,23 @@
+{%- if page.content contains '```mermaid' or content contains 'language-mermaid' -%}
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@13.0.0/dist/mermaid.esm.min.mjs';
+
+  const blocks = document.querySelectorAll('code.language-mermaid, .language-mermaid code');
+  if (blocks.length > 0) {
+    const nodes = [];
+    blocks.forEach((code) => {
+      const wrapper = code.closest('.language-mermaid');
+      const target = wrapper && wrapper !== code ? wrapper : code.closest('pre') || code.parentElement;
+      if (!target) return;
+      const pre = document.createElement('pre');
+      pre.className = 'mermaid';
+      pre.textContent = code.textContent;
+      target.replaceWith(pre);
+      nodes.push(pre);
+    });
+
+    mermaid.initialize({ startOnLoad: false });
+    await mermaid.run({ nodes });
+  }
+</script>
+{%- endif -%}
