@@ -256,8 +256,6 @@ sequenceDiagram
     T-->>C: DNS response
 ```
 
-
-
 ここで嬉しいのは、SQLの処理を省けるのに加えて、MySQLとのやりとりも減らせる事です。
 Zoneを探すのも、親をたどってワイルドカードを探すのも、まとめてPluginの中でやってしまいます。
 なので、Labelがいくつあっても、DNS権威サーバとPluginの間は `RESOLVE_CONTEXT` の1往復で済みます。

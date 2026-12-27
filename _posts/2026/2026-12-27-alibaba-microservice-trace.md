@@ -92,6 +92,8 @@ Tracingについては、一意なTraceIDをCall Graphで共有して、また�
 MicroserviceのCallの内訳としては、RPCが76%、間接通信(MQ)が23%、IPCは1%の割合で収集された。
 Productionサービスでは間接通信(MQ)が無視出来ない割合である事が分かる。
 
-> 通常のPodとSecure Podが同じNodeで動いてるの面白いかもしれない。
-> 取れているデータ的には、Jaegerに近いみたいなので、一般的なTracingと思って良いので、参考にするのも無駄じゃなさそう。
-> Containerの情報はcAdvisorとかで取れる物っぽそうかな？
+# 感想
+
+通常のPodとSecure Podが同じNodeで動いてるの面白いかもしれない。
+取れているデータ的には、Jaegerに近いみたいなので、一般的なTracingと思って良いので、参考にするのも無駄じゃなさそう。
+Containerの情報はcAdvisorとかで取れる物っぽそうかな？
