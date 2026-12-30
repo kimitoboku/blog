@@ -52,6 +52,13 @@ docker compose run --rm jekyll sh -lc \
    bundle exec jekyll build --config _config.yml,.jekyll-cache/ogp.yml'
 ```
 
+### Link cards
+
+Write `{% link_card https://example.com %}` on its own line in a post to
+render an OGP card. Metadata is fetched at build time and cached in
+`.jekyll-cache/link_cards.yml` for 7 days. Images are loaded directly from the
+linked site. If a site cannot be fetched, the tag falls back to a plain link.
+
 ### Rebuild
 
 ```bash
