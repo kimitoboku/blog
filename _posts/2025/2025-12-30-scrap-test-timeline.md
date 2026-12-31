@@ -1,7 +1,7 @@
 ---
 title: ScrapをClaude codeくんに実装してもらったのでテスト
 layout: scrap
-tags: [雑多]
+tags: [日記]
 categorise: 雑多
 date: 2025-12-30
 start_date: 2025-12-30

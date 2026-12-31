@@ -2,7 +2,7 @@
 layout: post
 title: 2026年に観た映画のなかからおすすめ
 date: 2026-12-30
-tags: [雑多, 生活, 映画]
+tags: [映画]
 categorise: 生活
 ---
 

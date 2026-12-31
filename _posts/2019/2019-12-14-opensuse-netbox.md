@@ -2,7 +2,7 @@
 layout: post
 title: openSUSEでnetboxをインストール
 date: 2019-12-14
-tags: [Network, ipam, openSUSE]
+tags: [Network, openSUSE]
 categorise: Network
 ---
 

@@ -2,7 +2,7 @@
 layout: post
 title: 平成最後のBlog記事なんだけど関係ない記事(RXT830を注文した)
 date: 2019-04-30
-tags: [雑多]
+tags: [Network, 買い物]
 categorise: 雑多
 ---
 

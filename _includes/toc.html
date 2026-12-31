@@ -1,39 +1,65 @@
-<details class="post-toc">
-  <summary class="post-toc-summary">目次</summary>
+<div class="post-toc">
+  <details class="post-toc-details">
+    <summary class="post-toc-summary">目次</summary>
+  </details>
   <nav class="post-toc-nav" aria-label="目次"></nav>
-</details>
+</div>
 
 <script>
-  (function () {
+  document.addEventListener('DOMContentLoaded', function () {
     const toc = document.querySelector('.post-toc');
     if (!toc) return;
 
     const nav = toc.querySelector('.post-toc-nav');
-    const content = document.querySelector('.post-content');
+    const content = document.querySelector('.post-content, .paper-content, .scrap-content');
     if (!content) {
       toc.remove();
       return;
     }
 
-    const headings = Array.from(content.querySelectorAll('h2, h3, h4'));
+    const headings = Array.from(content.querySelectorAll('h1, h2, h3, h4, h5, h6'));
     if (headings.length === 0) {
       toc.remove();
       return;
     }
 
-    const list = document.createElement('ul');
+    const root = document.createElement('ul');
+    const stack = [];
+    let currentList = root;
+    let lastItem = null;
+    let lastLevel = 0;
+
     headings.forEach((heading) => {
       if (!heading.id) {
         heading.id = heading.textContent.trim().toLowerCase().replace(/\s+/g, '-');
       }
+
+      const level = Number(heading.tagName.slice(1));
+      if (level > lastLevel) {
+        if (lastItem) {
+          const sublist = document.createElement('ul');
+          lastItem.appendChild(sublist);
+          stack.push({ level: lastLevel, list: currentList });
+          currentList = sublist;
+        }
+      } else {
+        while (stack.length > 0 && level <= stack[stack.length - 1].level) {
+          currentList = stack.pop().list;
+        }
+      }
+
       const item = document.createElement('li');
       item.className = 'post-toc-item post-toc-level-' + heading.tagName.toLowerCase();
       const link = document.createElement('a');
       link.href = '#' + encodeURIComponent(heading.id);
       link.textContent = heading.textContent;
       item.appendChild(link);
-      list.appendChild(item);
+      currentList.appendChild(item);
+
+      lastItem = item;
+      lastLevel = level;
     });
-    nav.appendChild(list);
-  })();
+
+    nav.appendChild(root);
+  });
 </script>

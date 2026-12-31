@@ -11,21 +11,24 @@ layout: default
       {% endif %}
       {{ page.title | escape }}
     </h1>
-    <p class="scrap-meta">
-      <span class="scrap-date-range">
-        <time class="dt-start" datetime="{{ page.start_date | date_to_xmlschema }}">
-          {{ page.start_date | date: "%Y-%m-%d" }}
-        </time>
-        {% if page.end_date %}
-          <span class="date-separator">-</span>
-          <time class="dt-end" datetime="{{ page.end_date | date_to_xmlschema }}">
-            {{ page.end_date | date: "%Y-%m-%d" }}
+    <div class="post-header-meta">
+      <p class="scrap-meta">
+        <span class="scrap-date-range">
+          <time class="dt-start" datetime="{{ page.start_date | date_to_xmlschema }}">
+            {{ page.start_date | date: "%Y-%m-%d" }}
           </time>
-        {% else %}
-          <span class="ongoing-indicator">~ 継続中</span>
-        {% endif %}
-      </span>
-    </p>
+          {% if page.end_date %}
+            <span class="date-separator">-</span>
+            <time class="dt-end" datetime="{{ page.end_date | date_to_xmlschema }}">
+              {{ page.end_date | date: "%Y-%m-%d" }}
+            </time>
+          {% else %}
+            <span class="ongoing-indicator">~ 継続中</span>
+          {% endif %}
+        </span>
+      </p>
+      {%- include toc.html -%}
+    </div>
     <ul class="post-meta-tags">
       <li class="post-meta-layout-label">scrap</li>
       {%- if page.tags -%}

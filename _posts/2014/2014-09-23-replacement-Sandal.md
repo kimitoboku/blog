@@ -2,7 +2,7 @@
 layout: post
 title: サンダルを買い替えた
 date: 2014-09-23
-tags: [雑多]
+tags: [買い物]
 categorise: 雑多
 ---
 

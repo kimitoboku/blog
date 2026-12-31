@@ -2,7 +2,7 @@
 layout: post
 title: PowerDNSのALIASレコードについて
 date: 2019-12-19
-tags: [Network, DNS, openSUSE]
+tags: [DNS, Network, PowerDNS, openSUSE]
 categorise: Network, DNS
 ---
 

@@ -2,7 +2,7 @@
 layout: post
 title: Linuxの勉強会一回目でやった所
 date: 2014-06-14
-tags: [Linux,勉強会]
+tags: [Linux, 勉強会]
 categorise: Linux
 ---
 

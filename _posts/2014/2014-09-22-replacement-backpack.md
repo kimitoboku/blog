@@ -2,7 +2,7 @@
 layout: post
 title: リュックサックを買い替えた
 date: 2014-09-22
-tags: [雑多]
+tags: [買い物]
 categorise: 雑多
 ---
 

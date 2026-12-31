@@ -2,7 +2,7 @@
 layout: post
 title: 1万年後のwhywaita Advent Calendarに想いを託して
 date: 2025-12-23
-tags: [雑多]
+tags: [Advent Calendar]
 categorise: 雑多
 ---
 

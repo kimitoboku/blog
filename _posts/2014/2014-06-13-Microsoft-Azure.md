@@ -2,7 +2,7 @@
 layout: post
 title: Microsoft Azure 勉強会に参加してきたっ
 date: 2014-06-12
-tags: [Azure,Microsoft,勉強会]
+tags: [Azure, 勉強会]
 categorise: 勉強会
 ---
 

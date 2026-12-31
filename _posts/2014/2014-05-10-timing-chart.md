@@ -1,6 +1,6 @@
 ---
 title: tchart.plでタイミングチャートかきかき
-tag: [論理回路]
+tags: [論理回路]
 categorise: 論理回路
 date: 2014-05-10
 layout: post

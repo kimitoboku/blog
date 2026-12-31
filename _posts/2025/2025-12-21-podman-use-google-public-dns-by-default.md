@@ -2,7 +2,7 @@
 layout: post
 title: Podmanがresolv.confをうまく読み込めなかったらDefaultのDNSでは8.8.8.8を使う
 date: 2025-12-21
-tags: [Linux, container, podman]
+tags: [Linux, container, DNS]
 categorise: Linux
 ---
 

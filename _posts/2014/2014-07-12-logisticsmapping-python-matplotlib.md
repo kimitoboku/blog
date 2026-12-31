@@ -1,7 +1,7 @@
 ---
 layout: post
 title: Pythonでロジスティック写像をかきかき
-tags: [ロジスティック写像,Python,matplotlib]
+tags: [Python, matplotlib]
 categorise: Assignment
 date: 2014-07-12
 ---

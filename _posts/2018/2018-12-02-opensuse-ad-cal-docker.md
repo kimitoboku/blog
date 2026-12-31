@@ -2,7 +2,7 @@
 layout: post
 title: openSUSEでDockerをインストールして．YaSTでアタッチまで
 date: 2018-12-02
-tags: [openSUSE, Docker]
+tags: [openSUSE, container, Advent Calendar]
 categorise: 雑多
 ---
 

@@ -2,7 +2,7 @@
 layout: post
 title: OpenStack DesignateでPoolの値を更新したらどのようにZoneに反映されるのか
 date: 2025-12-25
-tags: [OpenStack, Designate, DNS]
+tags: [DNS, OpenStack, Designate]
 categorise: OpenStack
 ---
 

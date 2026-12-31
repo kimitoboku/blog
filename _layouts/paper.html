@@ -5,11 +5,14 @@ layout: default
 
   <header class="paper-header">
     <h1 class="paper-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
-    <p class="post-meta">
-      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
-        {{ page.date | date: "%Y-%m-%d" }}
-      </time>
-    </p>
+    <div class="post-header-meta">
+      <p class="post-meta">
+        <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
+          {{ page.date | date: "%Y-%m-%d" }}
+        </time>
+      </p>
+      {%- include toc.html -%}
+    </div>
     <ul class="post-meta-tags">
       <li class="post-meta-layout-label">paper</li>
       {%- if page.tags -%}

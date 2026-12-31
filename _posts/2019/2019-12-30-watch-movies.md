@@ -2,7 +2,7 @@
 layout: post
 title: 2019年に見た映画まとめ
 date: 2019-12-30
-tags: [雑多, 映画]
+tags: [映画]
 categorise: 雑多
 ---
 

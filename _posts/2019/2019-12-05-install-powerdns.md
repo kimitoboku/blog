@@ -2,7 +2,7 @@
 layout: post
 title: openSUSEにPowerDNSをインストール
 date: 2019-12-05
-tags: [Network, DNS, openSUSE]
+tags: [DNS, Network, PowerDNS, openSUSE]
 categorise: Network
 ---
 

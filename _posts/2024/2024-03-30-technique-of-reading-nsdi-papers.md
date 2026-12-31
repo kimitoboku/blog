@@ -2,7 +2,7 @@
 layout: post
 title: NSDIの論文に目を通す技術
 date: 2024-03-30
-tags: [雑多]
+tags: [論文, Python]
 categorise: 雑多
 ---
 

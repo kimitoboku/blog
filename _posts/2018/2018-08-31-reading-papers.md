@@ -2,7 +2,7 @@
 layout: post
 title: 2018年8月の論文多読
 date: 2018-08-31
-tags: [論文多読, 雑多]
+tags: [論文]
 categorise: 雑多
 ---
 

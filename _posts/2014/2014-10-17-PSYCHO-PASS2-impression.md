@@ -2,7 +2,7 @@
 layout: post
 title: 昔のオタクっぽくPSYCHO-PASS2の2話までの感想?
 date: 2014-10-17
-tags: [アニメ,PSYCHO-PASS2]
+tags: [アニメ]
 categorise: アニメ
 ---
 

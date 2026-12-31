@@ -2,7 +2,7 @@
 layout: post
 title: openSUSEでPowerDNSをmaster，NSDをSlaveとしたDNSを構築
 date: 2019-12-12
-tags: [Network, DNS, openSUSE]
+tags: [DNS, Network, PowerDNS, openSUSE]
 categorise: Network
 ---
 

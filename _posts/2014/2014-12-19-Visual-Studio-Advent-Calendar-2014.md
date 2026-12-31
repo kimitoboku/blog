@@ -2,7 +2,7 @@
 layout: post
 title: Visual Studio入門記録
 date: 2014-12-19
-tags: [雑多,Visual Studio,git]
+tags: [Visual Studio, Advent Calendar]
 categorise: 雑多
 ---
 

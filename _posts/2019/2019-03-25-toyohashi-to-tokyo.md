@@ -2,7 +2,7 @@
 layout: post
 title: 豊橋から東京に引っ越した
 date: 2019-03-25
-tags: [雑多]
+tags: [生活]
 categorise: 雑多
 ---
 

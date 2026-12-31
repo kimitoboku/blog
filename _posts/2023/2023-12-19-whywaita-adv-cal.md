@@ -2,7 +2,7 @@
 layout: post
 title: Whywaitaに健やかに働いて貰うためにPowerDNSでGSLBっぽい事をする
 date: 2023-12-19
-tags: [雑多, 映画]
+tags: [DNS, Network, PowerDNS, Advent Calendar]
 categorise: 雑多
 ---
 

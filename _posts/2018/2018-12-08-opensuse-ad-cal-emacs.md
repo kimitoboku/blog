@@ -2,7 +2,7 @@
 layout: post
 title: openSUSEに新しめのEmacsのインストールとおすすめのプラグイン紹介
 date: 2018-12-08
-tags: [openSUSE, Emacs]
+tags: [openSUSE, Emacs, Advent Calendar]
 categorise: 雑多
 ---
 

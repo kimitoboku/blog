@@ -2,7 +2,7 @@
 layout: post
 title: クラウドストレージをgitのリポジトリに使う時のメモ
 date: 2014-11-27
-tags: [git,雑多]
+tags: [git]
 categorise: 雑多
 ---
 

@@ -2,7 +2,7 @@
 layout: post
 title: PowerDNSの便利さを捨てずにもっとDNS QueryをHandlingしたい
 date: 2026-12-20
-tags: [雑多, DNS, Network, PowerDNS, MySQL, Advent Calendar]
+tags: [DNS, Network, PowerDNS, Advent Calendar]
 categorise: 雑多
 ---
 

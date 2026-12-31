@@ -2,7 +2,7 @@
 layout: post
 title: 2023年に見た映画まとめ
 date: 2023-12-25
-tags: [雑多, 映画]
+tags: [映画]
 categorise: 雑多
 ---
 

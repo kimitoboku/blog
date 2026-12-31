@@ -2,7 +2,7 @@
 layout: paper
 title: "Characterizing Microservice Dependency and Performance: Alibaba Trace Analysisのメモ"
 date: 2026-12-27
-tags: [論文, Cloud, Microservice, Alibaba, SoCC]
+tags: [論文, Cloud, SoCC]
 categorise: 論文
 
 # 論文情報

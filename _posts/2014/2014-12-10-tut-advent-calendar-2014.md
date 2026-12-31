@@ -2,7 +2,7 @@
 layout: post
 title: TUTアドベントカレンダーの危機と聞いたのでお茶をにごそうかと?
 date: 2014-12-10
-tags: [雑多]
+tags: [TUT, Advent Calendar]
 categorise: 雑多
 ---
 

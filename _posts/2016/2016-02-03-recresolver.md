@@ -2,7 +2,7 @@
 layout: post
 title: DNSをなんとなく眺めるためのツールを作ってる
 date: 2016-02-03
-tags: [DNS,Network,雑多]
+tags: [DNS, Network]
 categorise: 雑多
 ---
 

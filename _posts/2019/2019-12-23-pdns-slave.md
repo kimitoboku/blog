@@ -2,7 +2,7 @@
 layout: post
 title: PowerDNSでMySQLをバックエンドにした時のゾーン転送受信時のクエリについて
 date: 2019-12-23
-tags: [Network, DNS, openSUSE]
+tags: [DNS, Network, PowerDNS, openSUSE]
 categorise: Network, DNS
 ---
 

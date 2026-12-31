@@ -5,14 +5,17 @@ layout: default
 
   <header class="post-header">
     <h1 class="post-title p-name" itemprop="name headline">{{ page.title | escape }}</h1>
-    <p class="post-meta">
-      <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
-        {{ page.date | date: "%Y-%m-%d" }}
-      </time>
-      {%- if page.author -%}
-        • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ page.author }}</span></span>
-      {%- endif -%}
-    </p>
+    <div class="post-header-meta">
+      <p class="post-meta">
+        <time class="dt-published" datetime="{{ page.date | date_to_xmlschema }}" itemprop="datePublished">
+          {{ page.date | date: "%Y-%m-%d" }}
+        </time>
+        {%- if page.author -%}
+          • <span itemprop="author" itemscope itemtype="http://schema.org/Person"><span class="p-author h-card" itemprop="name">{{ page.author }}</span></span>
+        {%- endif -%}
+      </p>
+      {%- include toc.html -%}
+    </div>
     <ul class="post-meta-tags">
       <li class="post-meta-layout-label">post</li>
       {%- if page.tags -%}
@@ -22,8 +25,6 @@ layout: default
       {%- endif -%}
     </ul>
   </header>
-
-  {%- include toc.html -%}
 
   <div class="post-content e-content" itemprop="articleBody">
     {{ content }}

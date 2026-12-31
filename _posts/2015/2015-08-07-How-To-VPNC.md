@@ -2,7 +2,7 @@
 layout: post
 title: VPNCを使ってpcfファイルからVPN接続
 date: 2015-08-07
-tags: [VPN,Network,雑多]
+tags: [Network, VPN]
 categorise: Network
 ---
 

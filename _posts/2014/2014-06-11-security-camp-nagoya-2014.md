@@ -1,7 +1,7 @@
 ---
 layout: post
 title: セキュリティ・ミニキャンプin名古屋 2014に参加してきた
-tags: [セキュリティ,勉強会]
+tags: [セキュリティ, 勉強会]
 categorise: 勉強会
 date: 2014-6-11
 ---

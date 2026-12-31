@@ -2,7 +2,7 @@
 layout: post
 title: openSUSEでDropboxを使う
 date: 2018-12-13
-tags: [openSUSE, Dropbox]
+tags: [openSUSE, Advent Calendar]
 categorise: 雑多
 ---
 

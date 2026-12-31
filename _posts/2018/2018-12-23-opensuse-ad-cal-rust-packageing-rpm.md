@@ -2,7 +2,7 @@
 layout: post
 title: Rust製のアプリケーションをパッケージング
 date: 2018-12-23
-tags: [openSUSE, Rust, OBS, rpm]
+tags: [openSUSE, Rust, Advent Calendar]
 categorise: 雑多
 ---
 

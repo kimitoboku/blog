@@ -2,7 +2,7 @@
 layout: post
 title: systemd-nspawnでopenSUSEを使う
 date: 2018-01-31
-tags: [Linux,openSUSE,container]
+tags: [Linux, openSUSE, container]
 categorise: 
 ---
 

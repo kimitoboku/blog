@@ -2,7 +2,7 @@
 layout: post
 title: 技科大がpingを返してくれない
 date: 2014-12-20
-tags: [雑多]
+tags: [Network, DNS, TUT]
 categorise: 雑多
 ---
 

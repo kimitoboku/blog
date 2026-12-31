@@ -2,7 +2,7 @@
 layout: post
 title: dabble.meが何時の間にか複数の画像のuploadに対応していた
 date: 2025-12-28
-tags: [雑多, 日記]
+tags: [日記]
 categorise: 雑多
 ---
 

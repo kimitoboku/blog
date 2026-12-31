@@ -2,7 +2,7 @@
 layout: post
 title: AlfredとmacOS付属モデルで音声入力するためのツールを作った
 date: 2026-12-27
-tags: [雑多, macOS, Alfred, 音声入力, Apple]
+tags: [macOS, 音声入力]
 categorise: 雑多
 ---
 
