@@ -59,6 +59,60 @@ render an OGP card. Metadata is fetched at build time and cached in
 `.jekyll-cache/link_cards.yml` for 7 days. Images are loaded directly from the
 linked site. If a site cannot be fetched, the tag falls back to a plain link.
 
+### Mermaid diagrams
+
+Fenced `mermaid` code blocks are rendered client-side with Mermaid.js. The
+script is only loaded on pages that contain a Mermaid block
+(`_includes/mermaid.html`).
+
+### Post layouts
+
+Posts default to the `post` layout, but two custom layouts are available via
+front matter.
+
+#### `paper`
+
+For paper review notes using the Ochiai format. Set `layout: paper` and fill
+in the front matter fields:
+
+- `paper_title`, `paper_url`, `paper_authors`, `paper_venue`, `paper_year`
+- `what`, `novelty`, `method`, `validation`, `discussion`, `next_papers`
+
+The six summary fields are rendered as cards above the article body.
+
+```yaml
+---
+layout: paper
+title: "..."
+date: 2026-01-01
+tags: [論文]
+paper_title: "..."
+paper_url: "https://..."
+---
+```
+
+#### `scrap`
+
+For Zenn-like scrap/timeline pages. Set `layout: scrap` and provide
+`start_date`. An `end_date` marks the entry as `DONE`; otherwise it is shown
+as `WIP`. Split the body into timeline entries with `---` (rendered as `<hr>`).
+
+```yaml
+---
+layout: scrap
+title: "..."
+start_date: 2025-12-30
+end_date: 2025-12-30
+---
+```
+
+### Home page and tags
+
+The home page lists posts as cards showing the layout name, tags, and status
+badges (`WIP` when `start_date` is set and `end_date` is not, `DONE` when both
+are set), plus a content preview tailored to each layout. Tag links point to
+`/tags/`.
+
 ### Rebuild
 
 ```bash

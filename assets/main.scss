@@ -841,3 +841,53 @@ pre.mermaid svg {
     aspect-ratio: 1200 / 630;
   }
 }
+
+/* 目次 */
+.post-toc {
+  margin: 0 0 1.5rem;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background-color: #f8fafc;
+  font-size: 0.9rem;
+}
+
+.post-toc-summary {
+  padding: 0.6rem 0.9rem;
+  cursor: pointer;
+  font-weight: 600;
+  color: #334155;
+  user-select: none;
+}
+
+.post-toc-nav {
+  padding: 0 0.9rem 0.7rem;
+}
+
+.post-toc-nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.post-toc-item {
+  margin: 0.25rem 0;
+  line-height: 1.4;
+}
+
+.post-toc-item a {
+  color: #475569;
+  text-decoration: none;
+}
+
+.post-toc-item a:hover {
+  color: #2563eb;
+  text-decoration: underline;
+}
+
+.post-toc-level-h3 {
+  padding-left: 1rem;
+}
+
+.post-toc-level-h4 {
+  padding-left: 2rem;
+}
